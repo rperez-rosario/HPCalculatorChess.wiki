@@ -1,1 +1,1 @@
-HP Calculator Chess [in action](https://youtube.com/shorts/HLDzqyRd3_Y?feature=share).
+See HP Calculator Chess [in action](https://youtube.com/shorts/HLDzqyRd3_Y?feature=share).
